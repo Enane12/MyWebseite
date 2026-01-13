@@ -1,0 +1,53 @@
+body{
+    background: url(SOIRÉE\ \(4\).png);
+}
+section{
+    align-items: center;
+    display: flex;
+    height: 100vh;
+}
+
+.photo-frame {
+
+position: relative;
+display: inline-block;
+border: 5px solid #fff; 
+padding: 10px;
+margin-top: 60px;
+transition: transform 0.3s ease, box-shadow 0.3s ease;
+width: 450px; 
+height: 500px; 
+overflow: hidden; 
+}
+
+.photo-frame:hover {
+    transform: scale(1.1); /* Zoom léger au survol */
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.3); /* Ombre plus prononcée au survol */
+}
+
+.photo-frame img:hover {
+    transform: rotate(5deg); /* Effet de rotation léger au survol */
+}
+
+.skill-title{
+    display: flex;
+    justify-content: space-between;
+}
+
+.card-body{
+    padding: 15px;
+}
+.card:hover {
+    transform: translateY(-10px); /* Légère translation vers le haut */
+    transition: transform 0.3s ease-in-out; /* Transition fluide */
+    transform: scale(1.05); /* Effet de zoom sur l'image */
+
+}
+
+.card img {
+    transition: transform 0.3s ease-in-out;
+}
+
+.card:hover img {
+    transform: scale(0.95); /* Effet de zoom sur l'image */
+}
