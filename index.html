@@ -11,232 +11,357 @@
 <body>
     
 <header class="navigation sticky-top">
-    <ul 
-        class="nav nav-pills nav-fill gap-2 p-1 small shadow-sm" id="pillNav2" role="tablist" style="background: rgba(247, 170, 53, 0.856); --bs-nav-link-color: var(--bs-white); --bs-nav-pills-link-active-color:rgba(247, 170, 53, 0.856); --bs-nav-pills-link-active-bg: var(--bs-white);">
-        <li class="nav-item" role="presentation">
-            <a class="nav-link active rounded-5" aria-current="page" href="#home">Home</a>
-        </li>
-        <li class="nav-item" role="presentation">
-            <a class="nav-link active rounded-5" aria-current="profile" href="#profile">Profile</a>
-        </li>
-        <li class="nav-item" role="presentation">
-            <a class="nav-link active rounded-5" aria-current="skills" href="#skills">Skills</a>
-        </li>
-        <li class="nav-item" role="presentation">
-            <a class="nav-link active rounded-5" aria-current="portfolio" href="#portfolio">Portfolio</a>
-        </li>
-        <li class="nav-item" role="presentation">
-            <a class="nav-link active rounded-5" aria-current="contact" href="#contact">Contact</a>
-        </li>
-    </ul>
+    <nav class="navbar navbar-expand-lg">
+        <div class="container">
+            <a class="navbar-brand" href="#home">
+                Ange <span>Enane</span>
+            </a>
+
+            <!-- Menu -->
+            <button class="navbar-toggler" type="button"
+                    data-bs-toggle="collapse"
+                    data-bs-target="#navbarMenu"
+                    aria-controls="navbarMenu"
+                    aria-expanded="false"
+                    aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>   
+            </button>
+
+            <div class="collapse navbar-collapse" id="navbarMenu">
+                <ul class="navbar-nav ms-auto align-items-lg-center">
+                    <li class="nav-item">
+                        <a class="nav-link" href="#home">Home</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#about">About</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#skills">Skills</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#portfolio">Projects</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link contact-btn" href="#contact">
+                            Contact Me
+                        </a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
 </header>
 
-<section id="home">
+<section id="home" class="home-section">
     <div class="container">
     <div class="row align-items-center">
-        <div class="col-md-6 text-center text-md-start">
+        <div class="col-md-6 text-center">
             <div class="photo-frame">
-                <img src="ange.jpeg" alt="Profile" class="img-fluid shadow-md">
+                <img src="Images/AngeEnane.jpeg" alt="Ange Enane" class="img-fluid">
             </div>
         </div>
         <div class="col-md-6 text-center text-md-start">
-            <h1 class="display-4">Hi, I'm <span class="" style="color:  rgba(247, 170, 53, 0.856);">Ange ENANE</span></h1>
-            <p class="lead">Computer Science Student passionate about learning and problem-solving.</p>
-            <a href="#profile" class="btn mt-1" style="width: 20%; height: 10%; background-color:  rgba(247, 170, 53, 0.856);">Learn More</a>
+            <h1 class="home-title">
+                Hi, I'm <span> Ange Enane</span>
+            </h1>
+            <h2 class="home-subtitle">
+                Computer Science Student at HTW Saar 
+            </h2>
+            <p class="home-description">
+                Aspiring Software Engineer passionate about building web applications, 
+                solving problems, and creating digital solutions.
+            </p>
+            <div class="home-button">
+                <a href="#portfolio" class="btn btn-primary-custom">View my projects</a>
+                <a href="#profile" class="btn btn-outline-dark mt-1">About me</a>
+
+            </div>
         </div>
     </div>
 </div>
 </section>
 
-<section id="profile" style="background: url(SOIRÉE\ \(5\).png);">
+<section id="about" class="about-section">
     <div class="container">
-        <div class="row align-items-center">
-            <h2 class="text-center mb-6">About me</h2>
-            <div class="col-md-5">
-                <div class="frame">
-                    <img src="ange.jpeg" alt="Profile" class="img-fluid rounded shadow" style="width: 75%;">
+        <h2 class="about-title text-center">About Me</h2>
+
+        <!-- Academic projects -->
+         <div class="academic-project">
+            <h3 class="text-center mb-4">Academic Projects</h3>
+            <p class="text-center section-description">
+                During my studies, I have worked on several academic projects that helped me developed my technical and problem-solving skills.
+            </p>
+            <div class="row g-4 mt-3">
+                <div class="col-md-6">
+                    <div class="academic-card">
+                        <h4>Ganz schön clever</h4>
+                        <p>Team project involving the development of a digital game application.</p>
+                        <span class="tech-tag">Java, Spring Boot, WebSocket</span>
+                        <span class="tech-tag">JavaScript, HTML, CSS</span>
+                    </div>
+                </div>
+
+                <div class="col-md-6">
+                    <div class="academic-card">
+                        <h4>Database Systems</h4>
+                        <p>Academic work involving database design, SQL queries, and data managment.</p>
+                        <span class="tech-tag">SQL</span>
+                        <span class="tech-tag">PostgreSQL</span>
+                    </div>
+                </div>
+
+                <div class="col-md-6">
+                    <div class="academic-card">
+                        <h4>Database Systems</h4>
+                        <p>Academic work involving database design, SQL queries, and data managment.</p>
+                        <span class="tech-tag">SQL</span>
+                        <span class="tech-tag">PostgreSQL</span>
+                    </div>
+                </div>
+
+                <div class="col-md-6">
+                    <div class="academic-card">
+                        <h4>Database Systems</h4>
+                        <p>Academic work involving database design, SQL queries, and data managment.</p>
+                        <span class="tech-tag">SQL</span>
+                        <span class="tech-tag">PostgreSQL</span>
+                    </div>
                 </div>
             </div>
-            <div class="col-md-5 text-md-start">
-                    <p> I am currently studying computer science at the university of Saarbrücken. During this time, 
-                    I have learned the basics of several programming languages, including Java, JavaScript, and Python. </p>
-                    
-                    <p>One of the things I enjoy most about programming is the constant challenge it brings. Every day, 
-                    whether working on a project or learning a new programming language, I face new challenges. 
-                    While it's not always easy, it offers me the opportunity to learn, discover, and push myself further. </p>
-                    
-                    <p>In addition to programming, i have a deep passion for fashion, reading, music and. now travel.</p>
-                    <p>I am also a Christian, and i actively serve in a church. These passions and values 
-                    help shape who i am, both personally and professionally.</p>
-                    <a href="AngeEnaneLebenslauf.pdf"  class="btn btn-lg" style = "background-color: rgba(247, 170, 53, 0.856)" target="_blank">Downlaod CV</a>
+
+            <!-- Beyond coding-->
+            <div class="beyond-coding">
+                <h3 class="text-center mb-4">Beyond Coding</h3>
+                <p>
+                    Beyond programmind, I enjoy reading, music, fashion, and travelling.
+                    My christian faith is an important part of my life, and I actively participate in church activities and community service.
+                </p>
             </div>
-        </div>
-    </div>
-</div>
+            <div class="text-center mt-5">
+                <a href="AngeEnaneLebenslauf.pdf"
+                class="btn btn-cv" download>Download CV</a>
+            </div>
+
+         </div>
 </section>
 
 
-<section id="skills" style="background: url(SOIRÉE\ \(4\).png);">
+<section id="skills" class="skills-section">
     <div class="container">
-        <h2 class="mb-4">My Skills</h2>
-        <div class="row">
-        <div class="col-md-6">
-           <div class="mb-4 position-relative">
-             <h6 class="skill-title">JavaScript
-                <span class="progress-percentage">90%</span>
-            </h6>
-            <div class="progress" style="height: 17px">
-                <div class="progress-bar" role="progressbar" style="width: 90%; background-color:  rgba(247, 170, 53, 0.856)"></div>
+        <h2 class="text-center skills-title">My Skills</h2>
+        <p class="text-center skills-description">Technologies and tools I have worked with during my studies and personal projects.</p>
+        <div class="row g-3">
+           <div class="col-md-6">
+             <!-- Programming Languages -->
+             <div class="skills-card">
+                <h3>Programming Languages</h3>
+                <div class="skills-tags">
+                    <span>Java</span>
+                    <span>Python</span>
+                    <span>JavaScript</span>
+                    <span>C#</span>
+                </div>
+             </div>
+           </div>
+           <div class="col-md-6">
+                <!-- Web Development -->
+                <div class="skills-card">
+                    <h3>Web Development</h3>
+                    <div class="skills-tags">
+                        <span>HTML</span>
+                        <span>CSS</span>
+                        <span>Bootstrap</span>
+                        <span>Spring Boot</span>
+                        <span>Node.js</span>
+                    </div>
                 </div>
            </div>
-       
-           <div class="mb-4 position-relative">
-                <h6 class="skill-title">PHP/SQL
-                    <span class="progress-percentage">80%</span>
-                </h6>
-                <div class="progress" style="height: 17px">
-                <div class="progress-bar" role="progressbar" style="width: 80%; background-color:  rgba(247, 170, 53, 0.856)"></div>
+           <div class="col-md-6">
+                <!-- Database Management -->
+                <div class="skills-card">
+                    <h3>Database Management</h3>
+                    <div class="skills-tags">
+                        <span>SQL</span>
+                        <span>PostgreSQL</span>
+                        <span>MongoDB</span>
+                    </div>
                 </div>
-           </div> 
+           </div>
+              <div class="col-md-6">
+                 <!-- Tools and Technologies -->
+                 <div class="skills-card">
+                      <h3>Tools and Technologies</h3>
+                      <div class="skills-tags">
+                            <span>Git</span>
+                            <span>GitHub</span>
+                            <span>Docker</span>
+                            <span>RESTful APIs</span>
+                      </div>
+                 </div>
 
-            <div class="mb-4 position-relative">
-                <h6 class="skill-title">Java - Spring Boot
-                    <span class="progress-percentage">75%</span>
-                </h6>
-                <div class="progress" style="height: 17px">
-                <div class="progress-bar" role="progressbar" style="width: 75%; background-color:  rgba(247, 170, 53, 0.856)"></div>
-                </div>
-            </div>
-
-            <div class="mb-4 position-relative">            
-                <h6 class="skill-title">Python
-                    <span class="progress-percentage">75%</span>
-                </h6>
-                <div class="progress" style="height: 17px">
-                <div class="progress-bar" role="progressbar" style="width: 75%; background-color:  rgba(247, 170, 53, 0.856)"></div>
-                </div>
-            </div>
-
-             
-        </div>
-        <div class="col-md-6">
-            <div class="mb-4 position-relative">
-                <h6 class="skill-title">REST-API
-                    <span class="progress-percentage">75%</span>
-                </h6>
-                <div class="progress " style="height: 17px">
-                <div class="progress-bar" role="progressbar" style="width: 75%; background-color:  rgba(247, 170, 53, 0.856)"></div>
-                </div>
-            </div>
-
-            <div class="mb-4 position-relative">
-                <h6 class="skill-title">BOOTSTRAP
-                    <span class="progress-percentage">95%</span>
-                </h6>
-                <div class="progress mb-4" style="height: 17px">
-                <div class="progress-bar" role="progressbar" style="width: 95%; background-color:  rgba(247, 170, 53, 0.856);"></div>
-                </div>
-            </div>
-
-            <div class="mb-4 position-relative">
-                <h6 class="skill-title">MS-OFFICE
-                    <span class="progress-percentage">85%</span>
-                </h6>
-                <div class="progress mb-4" style="height: 17px">
-                <div class="progress-bar" role="progressbar" style="width: 85%; background-color:  rgba(247, 170, 53, 0.856)"></div>
-                </div>
-            </div>
-
-            <div class="mb-4 position-relative">            
-                <h6 class="skill-title">Python
-                    <span class="progress-percentage">75%</span>
-                </h6>
-                <div class="progress" style="height: 17px">
-                <div class="progress-bar" role="progressbar" style="width: 75%; background-color:  rgba(247, 170, 53, 0.856)"></div>
-                </div>
-            </div>
         </div>
     </div>
     </div>
 </div>
 </section>
 
-<section id="portfolio" style="background: url(SOIRÉE\ \(5\).png);">
-    <div class="container text-center">
-        <div class="row align-items-center">
-            <h2>My portfolio</h2>
-            <div class="col-md-4">
-                <div class="card h-100">
-                    <img src="goodDad.jpg" class="card-img-top" alt="...">
-                    <div class="card-body">
-                        <h5 class="card-title ">Project 01</h5>
-                        <a href="https://enane12.github.io/be-a-good-dad/" class="btn" style="background-color:  rgba(247, 170, 53, 0.856)">View project</a>
-                    </div>
-                </div>
-            </div> 
-
-            <div class="col-md-4">
-                <div class="card h-100">
-                    <img src="game2.png" class="card-img-top" alt="...">
-                    <div class="card-body">
-                        <h5 class="card-title">Project 02</h5>
-                        <a href="https://enane12.github.io/Family-game-main/" class="btn" style="background-color:  rgba(247, 170, 53, 0.856)">View project</a>
-                    </div>
-                </div> 
-            </div>
-        
-            <div class="col-md-4">
-                <div class="card h-100">
-                    <img src="rechner.webp" class="mx-auto d-block" style="width: 230px; height: auto;">
-                    <div class="card-body">
-                        <h5 class="card-title">Project 03</h5>
-                        <a href="https://enane12.github.io/rechner/" class="btn" style="background-color:  rgba(247, 170, 53, 0.856);">View project</a>
-                    </div>
-                </div>
-            </div>
-<!--
-            <div class="col-md-3 mt-3">
-                <div class="card" style="width: 19rem; height: 25rem;">
-                <img src="gooddad.webp" class="card-img-top" alt="...">
-                <div class="card-body">
-                    <h5 class="card-title">Project 04</h5>
-                    <a href="#" class="btn" style="background-color:  rgba(247, 170, 53, 0.856)">View project</a>
-                </div>
-            </div> 
-        </div> 
-    </div>
-
--->
-</section>
-
-<section id="contact" style="background: url(SOIRÉE\ \(5\).png);">
+<section id="portfolio" class="portfolio-section">
     <div class="container">
-        <div class="row align-items-center">
-            <div class="text-center">
-                <h2>GET IN TOUCH</h2>
-                <div class="mt-4">
-                    <p><i class="fas fa-envelope"></i> <a href="mailto:angeenane12@gmail.com" class="mail-color">angeenane12@gmail.com</a></p>
-                <p><i class="fas fa-map-marker-alt"></i> Völklingen, Germany</p>
-                <div class="mt-4 d-flex justify-content-center">
-                    <a href="https://www.instagram.com/angymady/" class="btn btn-outline-light mx-2" style="color: black;"><i class="fab fa-instagram"></i></a>
-                    <a href="https://github.com/Enane12" class="btn btn-outline-light mx-2"><i class="fab fa-github" style="color: black;" ></i></a>
-                    <a href="https://www.linkedin.com/in/ange-e/" class="btn btn-outline-light mx-2"><i class="fab fa-linkedin" style="color: black;"></i></a>
-                </div>
-                </div>
+        <div class="text-center project-title">
+            <h2>My projects</h2>  </div>
+            <p class="text-center project-description">A selection of my recent work and personal projects.
+            </p>
+            <div class="row g-3">
+                <!--    Project 1     -->
+                    <div class="col-md-6">
+                        <div class="project-card">
+                            <div class="project-content">
+                                <h3>Mini virtual Filesystem</h3>
+                                <p>A java based project exploring
+                                distributed file management
+                                and communication between services.</p>
+                                <div class="project-tech">
+                                    <span>Java</span>
+                                    <span>gRPC</span>
+                                    <span>Protocol Buffers</span>
+                                </div>
+                                <div class="project-actions">
+                                    <a href="http://" target="_blank" rel="noopener noreferrer"
+                                    class="btn project-btn"> Live Demo
+                                    </a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                     <!--    Project 2     -->
+                    <div class="col-md-6">
+                        <div class="project-card">
+                            <div class="project-content">
+                                <h3>Wedding Invitation</h3>
+                                <p> A wedding invitation website
+                                designed to present event information
+                                and provide an interactive experience.</p>
+                                <div class="project-tech">
+                                    <span>React</span>
+                                    <span>Node.js</span>
+                                    <span>PostgreSQL Buffers</span>
+                                    <span>Express.js</span>
+                                </div>
+                                <div class="project-actions">
+                                    <span class="project-status">
+                                        <a href="#">In Progress</a>
+                                    </span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                      <!--    Project 03     -->
+                    <div class="col-md-6">
+                        <div class="project-card">
+                            <div class="project-content">
+                                <h3>Calculator Apps</h3>
+                                <p> A calculator application
+                                for performing arithmetic operations
+                                through a simple user interface.</p>
+                                <div class="project-tech">
+                                    <span>JavaScript</span>
+                                    <span>HTML</span>
+                                    <span>CSS</span>
+                                </div>
+                                <div class="project-actions">
+                                    <a href="http://" target="_blank" rel="noopener noreferrer"
+                                    class="btn project-btn"> Live Demo
+                                    </a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!--    Project 04     -->
+                    <div class="col-md-6">
+                        <div class="project-card">
+                            <div class="project-content">
+                                <h3>Tasks Manager</h3>
+                                <p> A task management application
+                                for organizing and tracking tasks
+                                    through a simple user interface.</p>
+                                <div class="project-tech">
+                                    <span>Java</span>
+                                    <span>Spring Boot</span>
+                                </div>
+                                <div class="project-actions">
+                                    <span class="project-status">
+                                        <a href="#">In Progress</a>
+                                    </span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
             </div>
-        </div>
     </div>
-</div>
+       
+
 </section>
 
-<footer class="text-center py-1 fixed-bottom">
+<section id="contact" class="contact-section">
+    <div class="container">
+
+        <h2 class="text-center contact-title">GET IN TOUCH</h2>
+        <p class="text-center contact-description">
+            I'm always open to new opportunities.
+            Feel free to get in touch!
+        </p>
+
+        <div class="contact-card">
+            <!-- Email-->
+                <div class="contact-item">
+                <i class="fas fa-envelope"></i>
+                <div>
+                    <h3>Email</h3>
+                    <a href="mailto:angeenane12@gmail.com">angeenane12@gmail.com</a>
+                </div>
+                </div>
+
+            <!-- Location-->
+            <div class="contact-item">
+                <i class="fas fa-map-marker-alt"></i>
+                <div>
+                    <h3>Location</h3>
+                    <p>Völklingen, Germany</p>
+                </div>
+            </div>
+
+                <!-- Social link-->
+            <div class="contact-socials">
+                <a href="https://github.com/Enane12"
+                target="_blank"
+                rel="noopener noreferrer"
+                aria-label="GitHub">
+                <i class="fab fa-github"></i>
+                </a>
+
+                <a href="https://www.linkedin.com/in/ange-e/"
+                target="_blank"
+                rel="noopener noreferrer"
+                aria-label="GitHub">
+                <i class="fab fa-linkedin"></i>
+                </a>
+            </div>
+        </div>
+
+    </div>
+</section>
+
+<footer class="text-center py-1">
   <!-- Copyright -->
   <div class="text-center p-3" style="background-color: rgba(0, 0, 0, 0.05);">
     © 2026 Copyright:Ange Enane
   </div>
   <!-- Copyright -->
 </footer>
-<script src="index.js"></script>
+<script type="module" src="index.js"></script>
 <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>
 </body>
 </html>
